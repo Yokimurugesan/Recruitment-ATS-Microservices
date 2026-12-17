@@ -1,6 +1,5 @@
 
 package com.ats.auth.controller;
-
 import com.ats.auth.dto.AuthResponse;
 import com.ats.auth.dto.LoginRequest;
 import com.ats.auth.dto.RefreshTokenRequest;
@@ -9,7 +8,6 @@ import com.ats.auth.dto.TokenRefreshResponse;
 import com.ats.auth.entity.User;
 import com.ats.auth.service.AuthService;
 import com.ats.auth.service.RefreshTokenService;
-
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;

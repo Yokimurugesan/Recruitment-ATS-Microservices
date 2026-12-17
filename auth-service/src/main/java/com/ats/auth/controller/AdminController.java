@@ -3,7 +3,6 @@ package com.ats.auth.controller;
 
 import com.ats.auth.dto.AdminUserResponse;
 import com.ats.auth.service.AdminUserService;
-
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
